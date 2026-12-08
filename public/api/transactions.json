@@ -1,0 +1,725 @@
+{
+  "currency": "INR",
+  "transactions": [
+    {
+      "id": "TXN-1060",
+      "date": "2026-11-30",
+      "customer": "Account 160",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 1800,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1030",
+      "date": "2026-11-30",
+      "customer": "Account 130",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 3100,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1059",
+      "date": "2026-11-29",
+      "customer": "Account 159",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 12800,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1029",
+      "date": "2026-11-29",
+      "customer": "Account 129",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 5400,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1058",
+      "date": "2026-11-28",
+      "customer": "Account 158",
+      "product": "Campus equipment",
+      "region": "West",
+      "amount": 8600,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1028",
+      "date": "2026-11-28",
+      "customer": "Account 128",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 14100,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1057",
+      "date": "2026-11-27",
+      "customer": "Account 157",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 12900,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1027",
+      "date": "2026-11-27",
+      "customer": "Account 127",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 10700,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1056",
+      "date": "2026-11-26",
+      "customer": "Account 156",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 4200,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1026",
+      "date": "2026-11-26",
+      "customer": "Account 126",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 8200,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1055",
+      "date": "2026-11-25",
+      "customer": "Account 155",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 3000,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1025",
+      "date": "2026-11-25",
+      "customer": "Account 125",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 5000,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1054",
+      "date": "2026-11-24",
+      "customer": "Account 154",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 13400,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1024",
+      "date": "2026-11-24",
+      "customer": "Account 124",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 11600,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1053",
+      "date": "2026-11-23",
+      "customer": "Account 153",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 12500,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1023",
+      "date": "2026-11-23",
+      "customer": "Account 123",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 9500,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1052",
+      "date": "2026-11-22",
+      "customer": "Account 152",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 11900,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1022",
+      "date": "2026-11-22",
+      "customer": "Account 122",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 11700,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1051",
+      "date": "2026-11-21",
+      "customer": "Account 151",
+      "product": "Tuition plan",
+      "region": "West",
+      "amount": 4800,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1021",
+      "date": "2026-11-21",
+      "customer": "Account 121",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 2900,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1050",
+      "date": "2026-11-20",
+      "customer": "Account 150",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 8600,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1020",
+      "date": "2026-11-20",
+      "customer": "Account 120",
+      "product": "Campus equipment",
+      "region": "South",
+      "amount": 8400,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1049",
+      "date": "2026-11-19",
+      "customer": "Account 149",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 9900,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1019",
+      "date": "2026-11-19",
+      "customer": "Account 119",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 7700,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1048",
+      "date": "2026-11-18",
+      "customer": "Account 148",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 3000,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1018",
+      "date": "2026-11-18",
+      "customer": "Account 118",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 8300,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1047",
+      "date": "2026-11-17",
+      "customer": "Account 147",
+      "product": "Campus equipment",
+      "region": "South",
+      "amount": 7300,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1017",
+      "date": "2026-11-17",
+      "customer": "Account 117",
+      "product": "Campus equipment",
+      "region": "East",
+      "amount": 5600,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1046",
+      "date": "2026-11-16",
+      "customer": "Account 146",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 7200,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1016",
+      "date": "2026-11-16",
+      "customer": "Account 116",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 11200,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1045",
+      "date": "2026-11-15",
+      "customer": "Account 145",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 12700,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1015",
+      "date": "2026-11-15",
+      "customer": "Account 115",
+      "product": "Skills course",
+      "region": "North",
+      "amount": 8900,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1044",
+      "date": "2026-11-14",
+      "customer": "Account 144",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 9400,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1014",
+      "date": "2026-11-14",
+      "customer": "Account 114",
+      "product": "Skills course",
+      "region": "North",
+      "amount": 3200,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1043",
+      "date": "2026-11-13",
+      "customer": "Account 143",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 12300,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1013",
+      "date": "2026-11-13",
+      "customer": "Account 113",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 9000,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1072",
+      "date": "2026-11-12",
+      "customer": "Account 172",
+      "product": "Skills course",
+      "region": "East",
+      "amount": 12200,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1042",
+      "date": "2026-11-12",
+      "customer": "Account 142",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 5700,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1012",
+      "date": "2026-11-12",
+      "customer": "Account 112",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 4600,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1071",
+      "date": "2026-11-11",
+      "customer": "Account 171",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 7800,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1041",
+      "date": "2026-11-11",
+      "customer": "Account 141",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 3200,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1011",
+      "date": "2026-11-11",
+      "customer": "Account 111",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 8200,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1070",
+      "date": "2026-11-10",
+      "customer": "Account 170",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 3200,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1040",
+      "date": "2026-11-10",
+      "customer": "Account 140",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 3500,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1010",
+      "date": "2026-11-10",
+      "customer": "Account 110",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 3900,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1069",
+      "date": "2026-11-09",
+      "customer": "Account 169",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 3500,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1039",
+      "date": "2026-11-09",
+      "customer": "Account 139",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 9300,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1009",
+      "date": "2026-11-09",
+      "customer": "Account 109",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 10100,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1068",
+      "date": "2026-11-08",
+      "customer": "Account 168",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 13700,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1038",
+      "date": "2026-11-08",
+      "customer": "Account 138",
+      "product": "Skills course",
+      "region": "North",
+      "amount": 14000,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1008",
+      "date": "2026-11-08",
+      "customer": "Account 108",
+      "product": "Tuition plan",
+      "region": "East",
+      "amount": 10200,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1067",
+      "date": "2026-11-07",
+      "customer": "Account 167",
+      "product": "Skills course",
+      "region": "East",
+      "amount": 3000,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1037",
+      "date": "2026-11-07",
+      "customer": "Account 137",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 5600,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1007",
+      "date": "2026-11-07",
+      "customer": "Account 107",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 8600,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1066",
+      "date": "2026-11-06",
+      "customer": "Account 166",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 7000,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1036",
+      "date": "2026-11-06",
+      "customer": "Account 136",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 9100,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1006",
+      "date": "2026-11-06",
+      "customer": "Account 106",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 12200,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1065",
+      "date": "2026-11-05",
+      "customer": "Account 165",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 13900,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1035",
+      "date": "2026-11-05",
+      "customer": "Account 135",
+      "product": "Skills course",
+      "region": "South",
+      "amount": 14300,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1005",
+      "date": "2026-11-05",
+      "customer": "Account 105",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 2100,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1064",
+      "date": "2026-11-04",
+      "customer": "Account 164",
+      "product": "Campus equipment",
+      "region": "West",
+      "amount": 8800,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1034",
+      "date": "2026-11-04",
+      "customer": "Account 134",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 13100,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1004",
+      "date": "2026-11-04",
+      "customer": "Account 104",
+      "product": "Tuition plan",
+      "region": "South",
+      "amount": 3800,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1063",
+      "date": "2026-11-03",
+      "customer": "Account 163",
+      "product": "Tuition plan",
+      "region": "West",
+      "amount": 1500,
+      "currency": "INR",
+      "status": "Pending"
+    },
+    {
+      "id": "TXN-1033",
+      "date": "2026-11-03",
+      "customer": "Account 133",
+      "product": "Skills course",
+      "region": "East",
+      "amount": 4300,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1003",
+      "date": "2026-11-03",
+      "customer": "Account 103",
+      "product": "Skills course",
+      "region": "West",
+      "amount": 3700,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1062",
+      "date": "2026-11-02",
+      "customer": "Account 162",
+      "product": "Campus equipment",
+      "region": "North",
+      "amount": 11700,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1032",
+      "date": "2026-11-02",
+      "customer": "Account 132",
+      "product": "Skills course",
+      "region": "East",
+      "amount": 4400,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1002",
+      "date": "2026-11-02",
+      "customer": "Account 102",
+      "product": "Tuition plan",
+      "region": "North",
+      "amount": 5000,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1061",
+      "date": "2026-11-01",
+      "customer": "Account 161",
+      "product": "Tuition plan",
+      "region": "West",
+      "amount": 11900,
+      "currency": "INR",
+      "status": "Paid"
+    },
+    {
+      "id": "TXN-1031",
+      "date": "2026-11-01",
+      "customer": "Account 131",
+      "product": "Campus equipment",
+      "region": "East",
+      "amount": 13400,
+      "currency": "INR",
+      "status": "Failed"
+    },
+    {
+      "id": "TXN-1001",
+      "date": "2026-11-01",
+      "customer": "Account 101",
+      "product": "Skills course",
+      "region": "East",
+      "amount": 2100,
+      "currency": "INR",
+      "status": "Paid"
+    }
+  ]
+}

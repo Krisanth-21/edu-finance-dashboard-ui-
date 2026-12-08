@@ -1,0 +1,19 @@
+{
+  "period": "November 2026",
+  "regions": [
+    "North",
+    "South",
+    "East",
+    "West"
+  ],
+  "products": [
+    "Tuition plan",
+    "Campus equipment",
+    "Skills course"
+  ],
+  "statuses": [
+    "Paid",
+    "Pending",
+    "Failed"
+  ]
+}
